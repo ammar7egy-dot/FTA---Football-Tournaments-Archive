@@ -1,0 +1,81 @@
+# ⚽ FTA — v0.1.0 Roadmap
+
+## Foundation & UI
+
+### 📁 1. Project Setup
+
+* [ ] إنشاء هيكل المشروع
+* [ ] إنشاء `app/`
+* [ ] إنشاء `ui/`
+* [ ] إنشاء `assets/`
+* [ ] إنشاء ملفات `__init__.py`
+* [ ] إعداد `main.py`
+* [ ] إعداد `requirements.txt`
+* [ ] إعداد `.gitignore`
+
+### ⚙️ 2. Application Foundation
+
+* [ ] إنشاء `app/app.py`
+* [ ] إعداد QApplication
+* [ ] إنشاء MainWindow
+* [ ] ربط `main.py` بالتطبيق
+* [ ] تشغيل التطبيق بنجاح
+
+### 🎨 3. UI Foundation
+
+* [ ] تصميم النافذة الرئيسية
+* [ ] Top Bar
+* [ ] Sidebar
+* [ ] Content Area
+* [ ] الألوان الأساسية
+* [ ] StyleSheet
+* [ ] الخطوط الأساسية
+* [ ] الأيقونات الأساسية
+
+### 🧭 4. Navigation
+
+* [ ] نظام التنقل بين الصفحات
+* [ ] Home
+* [ ] Tournaments
+* [ ] Countries
+* [ ] Organizations
+* [ ] Search
+* [ ] Settings
+* [ ] About
+
+### 🏠 5. Home Page
+
+* [ ] تصميم الصفحة الرئيسية
+* [ ] عنوان FTA
+* [ ] نبذة عن المشروع
+* [ ] بطاقات إحصائية مبدئية
+* [ ] أقسام رئيسية للوصول السريع
+
+### 🧹 6. Polish
+
+* [ ] توحيد التصميم
+* [ ] تحسين المسافات والأحجام
+* [ ] اختبار التنقل
+* [ ] إصلاح الأخطاء
+* [ ] تنظيف الكود
+
+### 📚 7. Documentation
+
+* [ ] تحديث `README.md`
+* [ ] تحديث `ROADMAP.md`
+* [ ] مراجعة `requirements.txt`
+
+### 🚀 8. Release
+
+* [ ] اختبار نهائي لـ v0.1.0
+* [ ] أول نسخة مستقرة من الأساس
+* [ ] Git Commit
+* [ ] Tag: `v0.1.0`
+
+---
+
+## 🎯 الهدف النهائي لـ v0.1.0
+
+الوصول إلى تطبيق **Football Tournaments Archive** يعمل فعليًا، بواجهة احترافية وأساس قابل للتوسع، **بدون الدخول بعد في قاعدة البيانات أو الأرشيف الفعلي**.
+
+**v0.1.0 = Foundation + UI + Navigation** ⚽🔥
