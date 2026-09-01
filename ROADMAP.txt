@@ -1,81 +1,282 @@
-# ⚽ FTA — v0.1.0 Roadmap
+# 🗺️ Football Tournaments Archive — Roadmap
 
-## Foundation & UI
+## 📍 Current Version
 
-### 📁 1. Project Setup
+**v0.1.0 — UI Foundation** ✅
 
-* [ ] إنشاء هيكل المشروع
-* [ ] إنشاء `app/`
-* [ ] إنشاء `ui/`
-* [ ] إنشاء `assets/`
-* [ ] إنشاء ملفات `__init__.py`
-* [ ] إعداد `main.py`
-* [ ] إعداد `requirements.txt`
-* [ ] إعداد `.gitignore`
-
-### ⚙️ 2. Application Foundation
-
-* [ ] إنشاء `app/app.py`
-* [ ] إعداد QApplication
-* [ ] إنشاء MainWindow
-* [ ] ربط `main.py` بالتطبيق
-* [ ] تشغيل التطبيق بنجاح
-
-### 🎨 3. UI Foundation
-
-* [ ] تصميم النافذة الرئيسية
-* [ ] Top Bar
-* [ ] Sidebar
-* [ ] Content Area
-* [ ] الألوان الأساسية
-* [ ] StyleSheet
-* [ ] الخطوط الأساسية
-* [ ] الأيقونات الأساسية
-
-### 🧭 4. Navigation
-
-* [ ] نظام التنقل بين الصفحات
-* [ ] Home
-* [ ] Tournaments
-* [ ] Countries
-* [ ] Organizations
-* [ ] Search
-* [ ] Settings
-* [ ] About
-
-### 🏠 5. Home Page
-
-* [ ] تصميم الصفحة الرئيسية
-* [ ] عنوان FTA
-* [ ] نبذة عن المشروع
-* [ ] بطاقات إحصائية مبدئية
-* [ ] أقسام رئيسية للوصول السريع
-
-### 🧹 6. Polish
-
-* [ ] توحيد التصميم
-* [ ] تحسين المسافات والأحجام
-* [ ] اختبار التنقل
-* [ ] إصلاح الأخطاء
-* [ ] تنظيف الكود
-
-### 📚 7. Documentation
-
-* [ ] تحديث `README.md`
-* [ ] تحديث `ROADMAP.md`
-* [ ] مراجعة `requirements.txt`
-
-### 🚀 8. Release
-
-* [ ] اختبار نهائي لـ v0.1.0
-* [ ] أول نسخة مستقرة من الأساس
-* [ ] Git Commit
-* [ ] Tag: `v0.1.0`
+The first version establishes the core structure, interface foundation, navigation, and visual identity of FTA.
 
 ---
 
-## 🎯 الهدف النهائي لـ v0.1.0
+# 🟢 v0.1.0 — UI Foundation
 
-الوصول إلى تطبيق **Football Tournaments Archive** يعمل فعليًا، بواجهة احترافية وأساس قابل للتوسع، **بدون الدخول بعد في قاعدة البيانات أو الأرشيف الفعلي**.
+### 1. Project Setup
 
-**v0.1.0 = Foundation + UI + Navigation** ⚽🔥
+* [x] Create project structure
+* [x] Create application packages
+* [x] Add `__init__.py` files
+* [x] Configure `requirements.txt`
+* [x] Configure `.gitignore`
+* [x] Create README
+* [x] Create ROADMAP
+
+### 2. Application Foundation
+
+* [x] Create `main.py`
+* [x] Create application runner
+* [x] Initialize PySide6
+* [x] Configure global stylesheet
+
+### 3. UI Foundation
+
+* [x] Create Main Window
+* [x] Create Top Bar
+* [x] Create Sidebar
+* [x] Create reusable Base Button
+* [x] Create Statistics Cards
+* [x] Create Quick Access Buttons
+* [x] Create Placeholder Pages
+* [x] Create Splash Screen
+
+### 4. Navigation
+
+* [x] Home navigation
+* [x] Tournaments navigation
+* [x] Countries navigation
+* [x] Organizations navigation
+* [x] Search navigation
+* [x] Settings navigation
+* [x] About navigation
+* [x] Active navigation states
+
+### 5. Home Page
+
+* [x] Welcome section
+* [x] Statistics section
+* [x] Quick Access section
+* [x] Initial visual hierarchy
+
+### 6. Polish
+
+* [x] Dark theme
+* [x] Sidebar styling
+* [x] Button hover states
+* [x] Active states
+* [x] Card hover states
+* [x] Spacing and alignment
+* [x] Splash screen styling
+
+### 7. Finalization
+
+* [x] Final testing
+* [x] Update README
+* [x] Update ROADMAP
+* [x] Release v0.1.0
+
+---
+
+# 🔵 v0.2.0 — Archive Foundation
+
+### Database
+
+* [ ] Design database architecture
+* [ ] Create SQLite database
+* [ ] Create database connection layer
+* [ ] Create initial tables
+* [ ] Create database models
+
+### Tournament System
+
+* [ ] Tournament model
+* [ ] Tournament list
+* [ ] Tournament details
+* [ ] Tournament categories
+* [ ] Tournament metadata
+
+### Season System
+
+* [ ] Season model
+* [ ] Season list
+* [ ] Season details
+* [ ] Connect seasons to tournaments
+
+### Data Foundation
+
+* [ ] Teams structure
+* [ ] Countries structure
+* [ ] Organizations structure
+* [ ] Basic relationships between entities
+
+---
+
+# 🟣 v0.3.0 — Football Data
+
+### Teams
+
+* [ ] Team database
+* [ ] Team profiles
+* [ ] Team history
+* [ ] Team tournament participation
+
+### Matches
+
+* [ ] Match database
+* [ ] Match details
+* [ ] Match results
+* [ ] Connect matches to seasons and teams
+
+### Winners
+
+* [ ] Tournament winners
+* [ ] Historical winners
+* [ ] Winner statistics
+
+---
+
+# 🟠 v0.4.0 — Search & Discovery
+
+### Search
+
+* [ ] Global search
+* [ ] Tournament search
+* [ ] Team search
+* [ ] Country search
+* [ ] Match search
+* [ ] Search filters
+
+### Discovery
+
+* [ ] Browse tournaments
+* [ ] Browse countries
+* [ ] Browse organizations
+* [ ] Related content navigation
+
+---
+
+# 🔴 v0.5.0 — Statistics & Records
+
+### Statistics
+
+* [ ] Tournament statistics
+* [ ] Team statistics
+* [ ] Match statistics
+* [ ] Historical statistics
+
+### Records
+
+* [ ] Tournament records
+* [ ] Team records
+* [ ] Historical records
+* [ ] Record comparison
+
+---
+
+# 🟡 v0.6.0 — Data Management
+
+### Data Tools
+
+* [ ] Add data
+* [ ] Edit data
+* [ ] Delete data
+* [ ] Import data
+* [ ] Export data
+* [ ] Data validation
+
+### Database Tools
+
+* [ ] Backup database
+* [ ] Restore database
+* [ ] Database integrity checks
+
+---
+
+# 🟦 v0.7.0 — Advanced UI
+
+### Interface
+
+* [ ] Tournament detail interface
+* [ ] Team detail interface
+* [ ] Country detail interface
+* [ ] Match detail interface
+* [ ] Advanced navigation
+
+### UX
+
+* [ ] Loading states
+* [ ] Empty states
+* [ ] Error states
+* [ ] Improved transitions
+* [ ] UI accessibility improvements
+
+---
+
+# 🌐 v0.8.0 — Localization
+
+* [ ] Localization architecture
+* [ ] English language
+* [ ] Arabic language
+* [ ] RTL support
+* [ ] Language selector
+* [ ] Multilingual data support
+
+---
+
+# 📊 v0.9.0 — Advanced Archive
+
+* [ ] Advanced statistics
+* [ ] Historical comparisons
+* [ ] Advanced filtering
+* [ ] Archive timeline
+* [ ] Data visualization
+* [ ] Advanced records
+
+---
+
+# 🏆 v1.0.0 — Football Tournaments Archive
+
+### Final Release
+
+* [ ] Complete tournament archive
+* [ ] Complete season archive
+* [ ] Complete team archive
+* [ ] Complete match archive
+* [ ] Complete country archive
+* [ ] Organization archive
+* [ ] Search system
+* [ ] Statistics system
+* [ ] Data management
+* [ ] Localization
+* [ ] Backup and restore
+* [ ] Final UI polish
+* [ ] Performance optimization
+* [ ] Final testing
+* [ ] Documentation
+* [ ] Production release
+
+---
+
+## 🔮 Future Possibilities
+
+Features that may be considered after v1.0.0:
+
+* Online synchronization
+* Community data contributions
+* Advanced football analytics
+* Extended historical datasets
+* Additional competitions and organizations
+* API integrations
+* Cloud database support
+
+---
+
+## 📌 Development Philosophy
+
+FTA will be developed incrementally.
+
+Each version should provide a stable and usable foundation for the next version rather than adding unfinished features too quickly.
+
+**Build → Test → Polish → Document → Release.**
+
+---
+
+**FTA — Preserving football history. ⚽**

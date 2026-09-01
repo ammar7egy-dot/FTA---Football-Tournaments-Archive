@@ -1,110 +1,105 @@
 # ⚽ Football Tournaments Archive (FTA)
 
-> A structured archive for football tournaments, seasons, teams, matches, results, records, and historical data.
+**Football Tournaments Archive (FTA)** is a desktop application designed to organize, preserve, and explore the history of football tournaments.
+
+The project aims to provide a structured archive for tournaments, seasons, teams, matches, results, winners, countries, organizations, statistics, and historical football data.
 
 ---
 
-## 📖 About
+## 🎯 Project Goals
 
-**Football Tournaments Archive (FTA)** is a desktop application designed to organize, explore, and preserve information about football tournaments from around the world.
-
-The project aims to build a structured football archive connecting tournaments with their seasons, teams, matches, winners, countries, organizations, and statistics.
-
-FTA is designed with a long-term focus on **historical football data, organization, discoverability, and data integrity**.
-
----
-
-## 🎯 Goals
-
-* 🏆 Archive football tournaments from around the world
-* 📅 Preserve tournament and season history
+* 🏆 Archive football tournaments
+* 📅 Preserve tournament seasons
 * ⚽ Organize teams and matches
 * 🌍 Connect tournaments with countries and organizations
-* 📊 Provide historical statistics and records
-* 🔎 Make football data easy to search and explore
-* 🗂️ Maintain structured and reliable data
-* 🌐 Support multiple languages in the future
+* 📊 Store statistics and records
+* 🔎 Provide powerful archive search
+* 🗂️ Maintain structured and reliable historical data
+* 🌐 Support multilingual content in the future
 
 ---
 
 ## ✨ Planned Features
 
-### 🏆 Tournaments
-
-* Tournament profiles
-* Tournament history
-* Previous names
-* Organizing organizations
-* Tournament status
-* Seasons archive
-
-### 📅 Seasons
-
-* Season information
-* Participants
-* Matches
-* Winners
-* Runners-up
-* Statistics
-
-### ⚽ Teams
-
-* Team profiles
-* Tournament participation
-* Titles
-* Historical information
-
-### 🌍 Countries
-
-* Countries
-* Continents
-* Confederations
-* National associations
-* Tournament participation
-
-### 🏟️ Matches
-
-* Match results
-* Dates
-* Venues
-* Stages
-* Extra time
-* Penalty shootouts
-* Match statistics
-
-### 📊 Statistics
-
-* Tournament records
-* Team records
-* Historical statistics
-* Winners statistics
-* Comparisons
-* Charts and visualizations
-
-### 🔎 Search
-
-* Global search
-* Advanced filters
-* Tournament search
-* Team search
-* Country search
-* Season search
-* Match search
-
-### 📦 Data Management
-
-* Data import
-* Data export
-* Validation
-* Duplicate detection
-* Database backups
+* 🏆 Tournament archive
+* 📅 Season archive
+* ⚽ Teams
+* 🌍 Countries
+* 🏛️ Football organizations
+* 🏟️ Matches and results
+* 📊 Statistics and records
+* 🔎 Search system
+* 🗃️ Data management
+* 📚 Historical football information
 
 ---
 
-## 🏗️ Project Structure
+## 🛠️ Technology
+
+* **Python**
+* **PySide6**
+* **SQLite / Database System**
+* **Git**
+* **GitHub**
+
+---
+
+## 📌 Current Version
+
+**v0.1.0 — UI Foundation**
+
+The first version establishes the core application structure, user interface foundation, navigation system, and initial visual design.
+
+### v0.1.0 Includes
+
+* Application foundation
+* Main Window
+* Splash Screen
+* Top Bar
+* Sidebar navigation
+* Active navigation states
+* Home Page
+* Statistics cards
+* Quick Access buttons
+* Placeholder pages
+* Dark UI theme
+* Basic navigation system
+* Initial responsive window sizing
+
+The archive database and actual football data will be developed in future versions.
+
+---
+
+## 🧩 Archive Structure
+
+The planned data relationship is:
 
 ```text
-FTA---Football-Tournaments-Archive/
+Tournament
+    ↓
+Season
+    ↓
+Teams
+    ↓
+Matches
+    ↓
+Results
+    ↓
+Winners
+    ↓
+Countries
+    ↓
+Organizations
+    ↓
+Statistics
+```
+
+---
+
+## 📁 Project Structure
+
+```text
+Football-Tournaments-Archive/
 │
 ├── app/
 │   ├── __init__.py
@@ -112,7 +107,33 @@ FTA---Football-Tournaments-Archive/
 │
 ├── ui/
 │   ├── __init__.py
-│   └── main_window.py
+│   ├── main_window.py
+│   │
+│   ├── components/
+│   │   ├── __init__.py
+│   │   ├── base_button.py
+│   │   ├── quick_access_button.py
+│   │   ├── quick_access_card.py
+│   │   ├── sidebar.py
+│   │   ├── stat_card.py
+│   │   └── top_bar.py
+│   │
+│   ├── pages/
+│   │   ├── __init__.py
+│   │   ├── about_page.py
+│   │   ├── countries_page.py
+│   │   ├── home_page.py
+│   │   ├── organizations_page.py
+│   │   ├── placeholder_page.py
+│   │   ├── search_page.py
+│   │   ├── settings_page.py
+│   │   ├── splash_page.py
+│   │   └── tournaments_page.py
+│   │
+│   └── styles/
+│       ├── __init__.py
+│       ├── stylesheet.py
+│       └── stylesheet2.py
 │
 ├── assets/
 │   ├── images/
@@ -129,79 +150,30 @@ FTA---Football-Tournaments-Archive/
 
 ---
 
-## 🛠️ Technology
-
-FTA is being developed as a desktop application using:
-
-* **Python**
-* **PySide6**
-* **SQLite / database system**
-* **Git & GitHub**
-
-Additional technologies may be introduced as the project evolves.
-
----
-
 ## 🚀 Development Status
 
-**Current Version:** `v0.1.0`
-
-**Status:** 🟡 In Development
-
-The project is currently in the **Foundation & Project Initialization** phase.
-
----
-
-## 🗺️ Roadmap
-
-The complete development roadmap is available in:
-
-```text
-ROADMAP.md
-```
-
-The project will be developed incrementally, starting with the application foundation and UI before expanding into the database, archive system, statistics, and advanced features.
+| Component              | Status     |
+| ---------------------- | ---------- |
+| Project Structure      | ✅ Complete |
+| Application Foundation | ✅ Complete |
+| Splash Screen          | ✅ Complete |
+| Main Window            | ✅ Complete |
+| Top Bar                | ✅ Complete |
+| Sidebar                | ✅ Complete |
+| Navigation             | ✅ Complete |
+| Home Page              | ✅ Complete |
+| UI Styling             | ✅ Complete |
+| Database               | ⏳ Planned  |
+| Tournament Data        | ⏳ Planned  |
+| Search System          | ⏳ Planned  |
+| Statistics             | ⏳ Planned  |
 
 ---
 
-## 📌 Project Philosophy
+## 📜 License
 
-FTA is built around a simple idea:
-
-> **Football history deserves a structured archive.**
-
-The goal is not simply to store football results, but to create a connected archive where information can be explored through relationships between:
-
-```text
-Tournament
-     ↓
-Season
-     ↓
-Teams
-     ↓
-Matches
-     ↓
-Results
-     ↓
-Winners
-     ↓
-Countries
-     ↓
-Organizations
-     ↓
-Statistics
-```
+License information will be added in a future version.
 
 ---
 
-## 📄 License
-
-License information will be added as the project approaches its first public release.
-
----
-
-## 👤 Project
-
-**Football Tournaments Archive (FTA)**
-
-A TPP project focused on building a structured and expandable football tournament archive.
+**FTA — Preserving football history. ⚽**
